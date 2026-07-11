@@ -7,6 +7,11 @@ project's Windows-only `ReBarState` tool. It reads and writes the driver's
 configuration EFI variable directly via efivarfs, harvesting your GPU's PCI
 data automatically from sysfs.
 
+**Scope:** this is a single-GPU, global-enable configurator, not a full
+`ReBarState` port. It does not offer the interactive menu, per-GPU BAR sizes,
+GPU selectors/exclusions, or the BAR-size-mask override. It covers the common
+case ("one NVIDIA card, turn Resizable BAR on") and nothing more.
+
 Background story and full walkthrough: [larssteck.de](https://larssteck.de/2026/07/nvidia-dmaallocmapping-crashes-fixed-with-resizable-bar-on-rtx-2070/)
 
 ## ⚠️ Read this first
